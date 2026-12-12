@@ -40,7 +40,7 @@ jobs:
           --results-directory TestResults
 
       - name: Subir cobertura
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: coverage
           path: TestResults/**/coverage.cobertura.xml
