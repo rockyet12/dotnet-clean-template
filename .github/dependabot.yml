@@ -5,6 +5,21 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    groups:
+      ef-core:
+        patterns:
+          - Microsoft.EntityFrameworkCore*
+      aspnet-core:
+        patterns:
+          - Microsoft.AspNetCore*
+      extensions:
+        patterns:
+          - Microsoft.Extensions*
+      testing:
+        patterns:
+          - coverlet*
+          - Microsoft.NET.Test.Sdk
+          - xunit*
 
   - package-ecosystem: github-actions
     directory: /
